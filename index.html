@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motor Elite — Supercarros</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <div class="nav-logo">MOTOR<span>ELITE</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="ativo">Modelos</a></li>
+      <li><a href="ferrari.html">Ferrari</a></li>
+      <li><a href="lamborghini.html">Lamborghini</a></li>
+      <li><a href="porsche.html">Porsche</a></li>
+      <li><a href="mclaren.html">McLaren</a></li>
+      <li><a href="bugatti.html">Bugatti</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-img"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Coleção Exclusiva 2024</p>
+      <h1>Máquinas<br/><em>Extraordinárias</em></h1>
+      <p>
+        Cinco marcas lendárias. Engenharia sem compromissos.
+        Descubra os supercarros que redefinem os limites do possível.
+      </p>
+      <div class="hero-btns">
+        <a href="#modelos" class="btn-primario">Ver Modelos</a>
+        <a href="ferrari.html" class="btn-secundario">Destaque: Ferrari</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA DE ESTATÍSTICAS -->
+  <div class="faixa-stats">
+    <div class="stat-item">
+      <div class="stat-numero">5</div>
+      <div class="stat-label">Marcas Lendárias</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-numero">1600<sup>+</sup></div>
+      <div class="stat-label">CV Combinados</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-numero">300<sup>+</sup></div>
+      <div class="stat-label">km/h de Velocidade</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-numero">2.4<sup>s</sup></div>
+      <div class="stat-label">0 a 100 km/h (Mais Rápido)</div>
+    </div>
+  </div>
+
+  <!-- SEÇÃO DE MODELOS -->
+  <section class="section-modelos" id="modelos">
+    <div class="section-header">
+      <div>
+        <p class="section-label">Nossa Frota</p>
+        <h2>Os Modelos</h2>
+      </div>
+      <p style="color: var(--branco-suave); font-size: 0.9rem; max-width: 300px; text-align: right; font-weight: 300;">
+        Passe o cursor sobre cada modelo para explorar suas especificações.
+      </p>
+    </div>
+
+    <div class="grid-modelos">
+
+      <!-- FERRARI (destaque) -->
+      <a href="ferrari.html" class="card-carro">
+        <div class="card-bg" style="background-image: url('img/ferrari-card.jpg');"></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-marca">Ferrari · Itália</p>
+          <h3 class="card-nome">SF90 Stradale</h3>
+          <div class="card-specs">
+            <div class="spec-item"><strong>1000</strong>cv</div>
+            <div class="spec-item"><strong>2.5s</strong>0-100</div>
+            <div class="spec-item"><strong>340</strong>km/h</div>
+          </div>
+          <span class="card-link">Explorar modelo</span>
+        </div>
+      </a>
+
+      <!-- LAMBORGHINI -->
+      <a href="lamborghini.html" class="card-carro">
+        <div class="card-bg" style="background-image: url('img/lamborghini-card.jpg');"></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-marca">Lamborghini · Itália</p>
+          <h3 class="card-nome">Huracán EVO</h3>
+          <div class="card-specs">
+            <div class="spec-item"><strong>640</strong>cv</div>
+            <div class="spec-item"><strong>2.9s</strong>0-100</div>
+            <div class="spec-item"><strong>325</strong>km/h</div>
+          </div>
+          <span class="card-link">Explorar modelo</span>
+        </div>
+      </a>
+
+      <!-- PORSCHE -->
+      <a href="porsche.html" class="card-carro">
+        <div class="card-bg" style="background-image: url('img/porsche-card.jpg');"></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-marca">Porsche · Alemanha</p>
+          <h3 class="card-nome">911 GT3 RS</h3>
+          <div class="card-specs">
+            <div class="spec-item"><strong>525</strong>cv</div>
+            <div class="spec-item"><strong>3.2s</strong>0-100</div>
+            <div class="spec-item"><strong>296</strong>km/h</div>
+          </div>
+          <span class="card-link">Explorar modelo</span>
+        </div>
+      </a>
+
+      <!-- McLAREN -->
+      <a href="mclaren.html" class="card-carro">
+        <div class="card-bg" style="background-image: url('img/mclaren-card.jpg');"></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-marca">McLaren · Reino Unido</p>
+          <h3 class="card-nome">720S Spider</h3>
+          <div class="card-specs">
+            <div class="spec-item"><strong>720</strong>cv</div>
+            <div class="spec-item"><strong>2.8s</strong>0-100</div>
+            <div class="spec-item"><strong>341</strong>km/h</div>
+          </div>
+          <span class="card-link">Explorar modelo</span>
+        </div>
+      </a>
+
+      <!-- BUGATTI -->
+      <a href="bugatti.html" class="card-carro">
+        <div class="card-bg" style="background-image: url('img/bugatti-card.jpg');"></div>
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-marca">Bugatti · França</p>
+          <h3 class="card-nome">Chiron</h3>
+          <div class="card-specs">
+            <div class="spec-item"><strong>1500</strong>cv</div>
+            <div class="spec-item"><strong>2.4s</strong>0-100</div>
+            <div class="spec-item"><strong>420</strong>km/h</div>
+          </div>
+          <span class="card-link">Explorar modelo</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CITAÇÃO DESTAQUE -->
+  <div class="citacao-destaque">
+    <blockquote>
+      Um supercarro não é apenas um veículo — é a expressão máxima do engenho humano,
+      onde cada curva, cada material e cada centésimo de segundo importa.
+    </blockquote>
+    <cite>— Motor Elite Magazine, 2026</cite>
+  </div>
+
+  <!-- IMAGEM FULLWIDTH -->
+  <div class="fullwidth-img">
+    <img src="img/ferrari-corrida.jpg" alt="Supercarro em pista" />
+    <div class="fullwidth-img-texto">
+      <p>VELOCIDADE</p>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">MOTOR<span>ELITE</span></div>
+        <p class="footer-desc">
+          O destino dos entusiastas de supercarros.
+          Informações, especificações e paixão por automóveis de alto desempenho.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Modelos</h4>
+        <ul>
+          <li><a href="ferrari.html">Ferrari SF90</a></li>
+          <li><a href="lamborghini.html">Lamborghini Huracán</a></li>
+          <li><a href="porsche.html">Porsche 911 GT3</a></li>
+          <li><a href="mclaren.html">McLaren 720S</a></li>
+          <li><a href="bugatti.html">Bugatti Chiron</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#">Supercarros</a></li>
+          <li><a href="#">Hipercars</a></li>
+          <li><a href="#">Elétricos</a></li>
+          <li><a href="#">Edições Especiais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Motor Elite — Todos os direitos reservados</p>
+      <p>Projeto Acadêmico — Aplicações Para Internet</p>
+    </div>
+  </footer>
+
+</body>
+</html>
